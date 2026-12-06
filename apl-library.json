@@ -1,0 +1,20 @@
+{
+  "name": "bagit",
+  "package": "bagit",
+  "version": "1.0.0",
+  "title": "مكتبة bagit — مكتبة bagit للغة APL للغة APL",
+  "description": "مكتبة bagit للغة APL. كلمات عربية للغة APL تلف حزمة bagit.",
+  "entry": "bagit_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "bagit"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "bagit"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-bagit"
+}
