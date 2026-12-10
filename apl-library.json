@@ -3,7 +3,7 @@
  "package": "bagit",
  "version": "1.0.0",
  "title": "مكتبة bagit للغة APL",
- "description": "مكتبة bagit للغة APL. كلمات عربية للغة APL تلف حزمة bagit.",
+ "description": "إنشاء حزم BagIt والتحقق منها بأسماء عربية: الملفات المحمولة ومحلل أوامرها.",
  "entry": "bagit_funcs.py",
  "license": "PSF-2.0",
  "python": ">=3.9",
